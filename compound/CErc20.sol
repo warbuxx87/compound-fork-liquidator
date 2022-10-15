@@ -10,7 +10,8 @@ interface CErc20 {
     function repayBorrowBehalf(address borrower, uint repayAmount) external returns (uint);
     function liquidateBorrow(address borrower, uint repayAmount, address collateral) external returns (uint);
     function borrowBalanceCurrent(address account) external returns (uint);
-    function balanceOfUnderlying(address account) external returns (uint);
+    function balanceOfUnderlying(address owner) external returns (uint);
+    function balanceOf(address owner) external view returns (uint256);
     function exchangeRateStored() external view returns (uint);
 }
 
